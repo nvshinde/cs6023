@@ -1,0 +1,7 @@
+*.zip
+# *tester/
+*input/
+*output/
+*extraTestCases
+*someMoreExtraTestCases
+
